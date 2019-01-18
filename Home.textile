@@ -1,0 +1,3 @@
+Welcome to the LocalWikiModoki wiki!
+
+See Readme.md.
